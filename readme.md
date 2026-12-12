@@ -2,7 +2,7 @@
 
 I wrote this script for our tech team at church, so they can easily create a YouTube stream from a service in PlanningCenter.
 
-The OAuth app for this script is called **Fontein Live**. Homepage: https://de-fontein.github.io/planning-center-yt-stream-creator/ · Privacy policy: https://de-fontein.github.io/planning-center-yt-stream-creator/privacy (both served by GitHub Pages from `docs/`).
+The OAuth app for this script is called **Fontein Live**. Homepage: https://fontein-live.kerkdefontein.nl · Privacy policy: https://fontein-live.kerkdefontein.nl/privacy (both served by GitHub Pages from `docs/`).
 
 ## TODOs:
 - TODO: Fix page switch detection
